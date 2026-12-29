@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Praneel P | Scrollable 3D Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="scene.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#drawing">Skip to projects</a>
+
+  <!-- Persistent Full-Viewport 3D Cinema Stage -->
+  <div class="cinema" aria-hidden="false">
+    <div class="cinema-glow" aria-hidden="true"></div>
+    <div class="cinema-grid" aria-hidden="true"></div>
+    <div class="cinema-vignette" aria-hidden="true"></div>
+
+    <div
+      class="stage"
+      tabindex="0"
+      role="group"
+      aria-label="Interactive 3D camera lens frame sequence. Use arrow keys, Page Up, Page Down, Home, or End to step frames, and Space to toggle still view."
+    >
+      <div class="ring ring-outer" aria-hidden="true"></div>
+      <div class="ring ring-inner" aria-hidden="true"></div>
+      <div class="reticle" aria-hidden="true"></div>
+      <div class="lens-shell">
+        <img
+          id="optic"
+          src="frames/0.webp"
+          width="800"
+          height="800"
+          alt="3D rendered camera lens assembly separating into graphite, titanium, blue coated glass, and copper rings"
+        >
+      </div>
+    </div>
+  </div>
+
+  <!-- Minimal Fixed Top Navigation -->
+  <header class="topbar">
+    <a href="#intro" class="brand" aria-label="Praneel P home">
+      <svg width="26" height="26" viewBox="0 0 32 32" aria-hidden="true">
+        <g stroke="currentColor" stroke-width="5">
+          <path d="M3 18 11 3M4 29 18 3M13 29 27 3M22 29 30 14"/>
+        </g>
+      </svg>
+      <span>Praneel P</span>
+    </a>
+    <nav aria-label="Primary">
+      <a href="#drawing">Vision</a>
+      <a href="#bills">Applied AI</a>
+      <a href="#findback">FindBack</a>
+      <a href="#resume">Résumé</a>
+      <a class="nav-cta" href="#contact">Contact ↗</a>
+    </nav>
+    <div class="progress-rail" aria-hidden="true"><span id="progress-fill"></span></div>
+  </header>
+
+  <!-- Vertical Chapter Rail (Desktop) -->
+  <aside class="chapter-rail" aria-label="Story chapters">
+    <a href="#intro" data-dot="0" aria-label="Arrival" title="Arrival"><span>00</span></a>
+    <a href="#drawing" data-dot="1" aria-label="Dimension Extractor" title="Dimension Extractor"><span>01</span></a>
+    <a href="#bills" data-dot="2" aria-label="AI Bill Compliance" title="AI Bill Compliance"><span>02</span></a>
+    <a href="#findback" data-dot="3" aria-label="FindBack" title="FindBack"><span>03</span></a>
+    <a href="#more-work" data-dot="4" aria-label="More Projects" title="Chatbot &amp; TravelGenie"><span>04</span></a>
+    <a href="#resume" data-dot="5" aria-label="Résumé" title="Résumé"><span>05</span></a>
+    <a href="#contact" data-dot="6" aria-label="Contact" title="Contact"><span>06</span></a>
+  </aside>
+
+  <!-- Full-Viewport Continuous Scroll Scenes -->
+  <main class="journey" id="journey">
+
+    <!-- SCENE 00: ARRIVAL / HERO -->
+    <section class="scene scene-hero" id="intro" data-scene="0" data-label="OPTICS / ARRIVAL" data-theme="hero">
+      <div class="scene-inner">
+        <div class="hero-copy anim" data-role="rise">
+          <div class="eyebrow"><i></i> Bengaluru, India &middot; RVCE &rsquo;29</div>
+          <h1 class="display-title">
+            <span class="line">Praneel P<em class="dot">.</em></span>
+          </h1>
+          <p class="hero-sub">Computer Science &amp; Engineering</p>
+          <p class="lead">
+            I build software that reads engineering drawings, checks invoices, and helps students recover lost items.
+          </p>
+          <div class="actions">
+            <a class="btn-primary" href="#drawing">Explore the sequence <span aria-hidden="true">↓</span></a>
+            <a class="btn-ghost" href="#resume">Read résumé <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <div class="scroll-hint anim" data-role="fade">
+          <span class="scroll-line" aria-hidden="true"></span>
+          <span>Scroll to disassemble the lens</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCENE 01: DIMENSION EXTRACTOR -->
+    <section class="scene scene-left" id="drawing" data-scene="1" data-label="01 / COMPUTER VISION" data-theme="vision">
+      <div class="scene-inner">
+        <article class="glass-panel anim" data-role="slide-left">
+          <div class="eyebrow">01 / Computer vision</div>
+          <h2>From drawings<br>to dimensions<em class="dot">.</em></h2>
+          <p>
+            Engineering drawings pack measurements and geometry into a single image. My extractor uses OpenCV to identify both and displays the extracted measurements in an interactive Flask dashboard.
+          </p>
+          <ul class="chips" aria-label="Tools used">
+            <li>Python</li>
+            <li>OpenCV</li>
+            <li>Flask</li>
+          </ul>
+          <div class="panel-actions">
+            <a class="repo-link" href="https://github.com/praneelp23/autodimension_web">GitHub repo &middot; autodimension_web ↗</a>
+          </div>
+          <p class="source-note">Verified public repo on GitHub (<code>praneelp23/autodimension_web</code>). LinkedIn separately lists Dimension Extractor; live demo and individual contributions pending confirmation.</p>
+        </article>
+
+        <div class="callout anim" data-role="float-right" aria-hidden="true">
+          <span class="callout-code">LAYER 01</span>
+          <strong>Geometry + Measurements</strong>
+          <small>Interactive review dashboard</small>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCENE 02: AI BILL COMPLIANCE (PEAK EXPLODED VIEW) -->
+    <section class="scene scene-right" id="bills" data-scene="2" data-label="02 / APPLIED AI" data-theme="ai">
+      <div class="scene-inner">
+        <div class="callout callout-alt anim" data-role="float-left" aria-hidden="true">
+          <span class="callout-code">LAYER 02 &middot; EXPLODED</span>
+          <strong>OCR &rarr; Classification &rarr; GST</strong>
+          <small>Consumer irregularity report</small>
+        </div>
+
+        <article class="glass-panel anim" data-role="slide-right">
+          <div class="eyebrow">02 / Applied AI</div>
+          <h2>Reading beyond<br>the receipt<em class="dot">.</em></h2>
+          <p>
+            My bill analysis project passes invoice text through OCR, classifies entries with machine learning, and flags potential GST irregularities in a consumer report.
+          </p>
+          <ul class="chips" aria-label="Tools used">
+            <li>Python</li>
+            <li>Flask</li>
+            <li>PaddleOCR</li>
+            <li>Scikit-learn</li>
+            <li>Gemini API</li>
+          </ul>
+          <p class="source-note">No matching public GitHub repository verified yet under <code>praneelp23</code>. Live demo and results pending confirmation.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- SCENE 03: FINDBACK (DISTINCT VERIFIED PROJECT) -->
+    <section class="scene scene-left" id="findback" data-scene="3" data-label="03 / FINDBACK" data-theme="findback">
+      <div class="scene-inner">
+        <article class="glass-panel glass-highlight anim" data-role="slide-left">
+          <div class="eyebrow">03 / Independent student prototype</div>
+          <h2>FindBack<em class="dot">.</em></h2>
+          <p>
+            An independent campus lost-and-found student prototype supporting photo and text report drafts, potential matches, messaging after claim acceptance, and returned status tracking.
+          </p>
+          <div class="flow-strip" aria-label="FindBack workflow">
+            <span>Photo / text draft</span>
+            <i aria-hidden="true">&rarr;</i>
+            <span>Potential matches</span>
+            <i aria-hidden="true">&rarr;</i>
+            <span>Messaging after claim</span>
+            <i aria-hidden="true">&rarr;</i>
+            <span>Returned status</span>
+          </div>
+          <div class="panel-actions">
+            <a class="repo-link" href="https://github.com/praneelp23/FindBack">GitHub repo &middot; FindBack ↗</a>
+          </div>
+          <p class="source-note">
+            Verified public repo on GitHub (<code>praneelp23/FindBack</code>) and local <code>FindBack-Gemini/README.md</code>. Live URL and results are not verified.
+            LinkedIn separately lists Campus Seek; FindBack and Campus Seek are <strong>not</strong> assumed to be identical.
+          </p>
+        </article>
+
+        <div class="callout anim" data-role="float-right" aria-hidden="true">
+          <span class="callout-code">PROTOTYPE STATUS</span>
+          <strong>Local README Verified</strong>
+          <small>Live URL &amp; outcomes unverified</small>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCENE 04: CAMPUS CHATBOT & TRAVELGENIE -->
+    <section class="scene scene-split" id="more-work" data-scene="4" data-label="04 / MORE WORK" data-theme="systems">
+      <div class="scene-inner">
+        <div class="scene-heading anim" data-role="rise">
+          <div class="eyebrow">04 / Academic projects</div>
+          <h2>Built for real workflows<em class="dot">.</em></h2>
+        </div>
+
+        <div class="duo-grid">
+          <article class="glass-panel anim" data-role="card-left">
+            <span class="card-index">A / Campus utility</span>
+            <h3>Campus Lost &amp; Found AI Chatbot</h3>
+            <p>
+              Students can report a missing or recovered item, search stored reports, and find potential matches through a chatbot interface.
+            </p>
+            <ul class="chips" aria-label="Tools used">
+              <li>Python</li>
+              <li>Flask</li>
+              <li>SQLite</li>
+              <li>Gemini API</li>
+            </ul>
+            <p class="source-note">No separate verified GitHub repo mapped; kept distinct from <code>FindBack</code> and LinkedIn&rsquo;s Campus Seek.</p>
+          </article>
+
+          <article class="glass-panel anim" data-role="card-right">
+            <span class="card-index">B / Decision engine</span>
+            <h3>TravelGenie</h3>
+            <p>
+              A C99 recommendation engine uses budget, season, weather, and personal preferences to suggest destinations through a responsive web interface.
+            </p>
+            <ul class="chips" aria-label="Tools used">
+              <li>C99</li>
+              <li>Python</li>
+              <li>JavaScript</li>
+              <li>HTML / CSS</li>
+              <li>OpenWeather API</li>
+            </ul>
+            <div class="panel-actions">
+              <a class="repo-link" href="https://github.com/praneelp23/TravelGenie">GitHub repo &middot; TravelGenie ↗</a>
+            </div>
+            <p class="source-note">Verified public repo on GitHub (<code>praneelp23/TravelGenie</code>).</p>
+          </article>
+        </div>
+        <p class="scene-note anim" data-role="fade">
+          Live demos, verified outcomes and individual contributions pending confirmation.
+        </p>
+      </div>
+    </section>
+
+    <!-- SCENE 05: RÉSUMÉ (READABLE EDITORIAL SHEET) -->
+    <section class="scene scene-resume" id="resume" data-scene="5" data-label="05 / RÉSUMÉ" data-theme="resume">
+      <div class="scene-inner">
+        <article class="resume-sheet anim" data-role="rise">
+          <div class="resume-head">
+            <div>
+              <div class="eyebrow">05 / Résumé</div>
+              <h2>Skills &amp; education<em class="dot">.</em></h2>
+            </div>
+            <button id="print" class="btn-ghost" type="button">Print résumé / Save PDF ↗</button>
+          </div>
+
+          <div class="resume-cols">
+            <div>
+              <h3>Technical skills</h3>
+              <dl class="spec-list">
+                <dt>Programming &amp; web</dt>
+                <dd>Java, C, Python, JavaScript, SQL, HTML, CSS</dd>
+                <dt>Frameworks &amp; libraries</dt>
+                <dd>Flask, OpenCV, Scikit-learn, PaddleOCR</dd>
+                <dt>Databases &amp; tools</dt>
+                <dd>MySQL, SQLite, Git, GitHub, VS Code</dd>
+                <dt>Currently exploring</dt>
+                <dd>Retrieval-augmented generation &amp; data structures &amp; algorithms</dd>
+              </dl>
+            </div>
+
+            <div>
+              <h3>Education</h3>
+              <dl class="spec-list">
+                <dt>RV College of Engineering, Bengaluru</dt>
+                <dd>
+                  B.E. in Computer Science Engineering<br>
+                  Aug 2025 &ndash; Jul 2029 (expected)<br>
+                  First-year CGPA: 9.6
+                  <span class="claim-flag">Source note: an earlier draft (<code>dist/index.html</code>) listed Semester 1 CGPA as 9.8. Kept separate pending confirmation; not conflated.</span>
+                </dd>
+                <dt>BGS Pre-University College</dt>
+                <dd>Class XII &middot; 2025 &middot; 98%</dd>
+                <dt>Entrance examinations</dt>
+                <dd>KCET rank 413 &middot; COMEDK rank 272<br>JEE Main &middot; 98.5 percentile</dd>
+              </dl>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SCENE 06: CONTACT & FINALE -->
+    <section class="scene scene-contact" id="contact" data-scene="6" data-label="06 / CONTACT" data-theme="finale">
+      <div class="scene-inner">
+        <div class="contact-card anim" data-role="rise">
+          <div class="eyebrow">06 / Contact</div>
+          <h2>Let&rsquo;s build something<br>sharp<em class="dot">.</em></h2>
+          <a class="email-link" href="mailto:purushothampraneel@gmail.com">purushothampraneel@gmail.com ↗</a>
+          <div class="actions">
+            <a class="btn-primary" href="https://github.com/praneelp23">GitHub ↗</a>
+            <a class="btn-ghost" href="https://linkedin.com/in/pranneell23">LinkedIn ↗</a>
+            <a class="btn-ghost" href="https://leetcode.com/pranneell23">LeetCode ↗</a>
+          </div>
+          <p class="source-note">Handle check flagged: GitHub uses <code>praneelp23</code> while LinkedIn and LeetCode use <code>pranneell23</code>.</p>
+          <footer class="inline-footer">
+            <a href="#intro">Back to top ↑</a>
+            <span>3D lens sequence &middot; Blender Cycles / CUDA (97 frames)</span>
+          </footer>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Floating Optical Scrubber HUD -->
+  <div class="scrubber" role="region" aria-label="Lens animation controls">
+    <span id="counter" aria-live="polite">OPTICS / 001</span>
+    <span id="scene-badge" class="scene-badge">OPTICS / ARRIVAL</span>
+    <input
+      id="frame-slider"
+      type="range"
+      min="0"
+      max="96"
+      step="1"
+      value="0"
+      aria-label="Inspect lens animation frame"
+      disabled
+    >
+    <button id="mode" type="button" disabled>Still view</button>
+  </div>
+</body>
+</html>
